@@ -19,20 +19,35 @@ allure serve allure-results --open
 allure serve allure-results --port 5055
 
 ## Кастомные запуски (Allure-фильтры)
+
 pytest --allure-stories "Превью корзины"     # изменилось hover-превью
+
 pytest --allure-stories "Промо"              # изменилось промо
+
 pytest --allure-stories "Карточки товаров"   # изменились карточки меню
+
 pytest --allure-stories "Диалог добавления"  # изменился диалог по правому клику
+
 pytest --allure-stories "Навигация"          # изменилась шапка/переходы
+
 pytest --allure-stories "Страница корзины"   # изменилась таблица корзины
+
 pytest --allure-stories "Форма оплаты"       # изменилась форма оплаты
+
 pytest --allure-stories "Валидация формы"    # изменилась валидация
+
 pytest --allure-features "Демо-режимы"       # ad=1 и breakable=1
+
 pytest --allure-features "Меню"
+
 pytest --allure-features "Корзина"
+
 pytest --allure-features "Оформление заказа"
+
 pytest --allure-features "Демо-режимы"
+
 pytest --allure-severities critical
+
 pytest --allure-features "Корзина" --allure-severities critical
 
 # Что покрыто
