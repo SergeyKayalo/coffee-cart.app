@@ -7,11 +7,16 @@ class BaseElement:
         self.locator = locator
 
     def find(self):
-        # Playwright сам ждёт появления элемента, отдельный WebDriverWait не нужен
         return self.page.locator(self.locator)
 
     def click(self):
         self.find().click()
+
+    def right_click(self):
+        self.find().click(button="right")
+
+    def double_click(self):
+        self.find().dblclick()
 
     def hover(self):
         self.find().hover()
